@@ -1042,7 +1042,7 @@ a {
 
 @media (max-width: 835px) {
   .navbar-link {
-    font-size: 0.75em;
+    font-size: 1em;
   }
 
   .left h1 {
